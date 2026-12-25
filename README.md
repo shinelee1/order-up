@@ -2,7 +2,7 @@
   <img src="Assets/printer.png" alt="Order Up's ivory receipt printer" width="250">
   <h1>Order Up!</h1>
   <p><strong>A little restaurant for your real life.</strong></p>
-  <p>A native, tactile productivity desk for macOS.</p>
+  <p>A native tactile productivity desk for macOS.</p>
 </div>
 
 Order Up turns everyday tasks into the tickets of a restaurant shift. Write them on a guest check, hang them on the order rail, print them, and spike them when they're finished. Wind a tomato kitchen timer when it's time to focus.
@@ -20,7 +20,7 @@ Order Up turns everyday tasks into the tickets of a restaurant shift. Write them
 
 ## Get started
 
-Requires macOS 14 Sonoma or later. This is an early preview.
+You do need macOS 14 Sonoma or later. This is an early preview.
 
 **From Releases:** download the macOS disk image if available, open it, and drag Order Up into Applications. Preview builds are ad-hoc-signed, not notarized by Apple; Gatekeeper may block them. If that happens, use the source-build instructions below. Do not disable Gatekeeper.
 
