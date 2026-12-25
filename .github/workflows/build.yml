@@ -1,0 +1,21 @@
+name: Build macOS preview
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and package universal preview
+        run: bash package.command
+      - uses: actions/upload-artifact@v4
+        with:
+          name: order-up-macos-preview
+          path: dist/
+          if-no-files-found: error
